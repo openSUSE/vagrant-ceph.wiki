@@ -1,0 +1,1 @@
+* Be careful with CPU specfic settings. Setting ```provider.cpu_model = 'Haswell-noTSX'``` for example has been known to break ceph builds with messages like ```error: inlining failed in call to always_inline '_mm_alignr_epi8': target specific option mismatch```
